@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "school-frontend",
   "version": "0.0.0",
   "scripts": {
@@ -41,5 +42,21 @@
     "jsdom": "^27.1.0",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
+=======
+  "name": "mock-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "json": "^11.0.0",
+    "server": "^1.0.42"
+>>>>>>> 058511ec324eeaba100a8bf6af48231079c5d61b
   }
 }
