@@ -1,0 +1,14 @@
+{
+  "students": [
+    {
+      "name": "Priya Singh j",
+      "class": "9",
+      "section": "B",
+      "rollNo": 5,
+      "parentName": "Mrs. Singh",
+      "phone": "987650077",
+      "status": "ACTIVE",
+      "id": "2"
+    }
+  ]
+}
