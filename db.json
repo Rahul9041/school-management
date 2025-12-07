@@ -1,14 +1,163 @@
 {
   "students": [
     {
-      "name": "Priya Singh j",
-      "class": "9",
+      "id": "5921",
+      "name": "Rahul",
+      "class": "10",
       "section": "B",
-      "rollNo": 5,
-      "parentName": "Mrs. Singh",
-      "phone": "987650077",
+      "rollNo": 14701,
+      "parentName": "Paul",
+      "phone": "7474551515",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "0c7e",
+      "name": "Farhan ",
+      "class": "10",
+      "section": "C",
+      "rollNo": 14702,
+      "parentName": "Aktar",
+      "phone": "9914585755",
+      "status": "ACTIVE"
+    },
+    {
+      "name": "Love",
+      "class": "10",
+      "section": "B",
+      "rollNo": 14702,
+      "parentName": "singh",
+      "phone": "8844755548",
       "status": "ACTIVE",
-      "id": "2"
+      "id": "5eca"
+    },
+    {
+      "id": "f20a",
+      "name": "Rohit",
+      "class": "10",
+      "section": "B",
+      "rollNo": 14704,
+      "parentName": "sharma ",
+      "phone": "9944115557",
+      "status": "ACTIVE"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "e35a",
+      "date": "2025-12-05",
+      "attendance": [
+        {
+          "id": "5921",
+          "name": "Rahul",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14701,
+          "parentName": "Paul",
+          "phone": "7474551515",
+          "status": "ACTIVE",
+          "present": true
+        },
+        {
+          "id": "0c7e",
+          "name": "Farhan ",
+          "class": "10",
+          "section": "C",
+          "rollNo": 14702,
+          "parentName": "Aktar",
+          "phone": "9914585755",
+          "status": "ACTIVE",
+          "present": false
+        },
+        {
+          "id": "5eca",
+          "name": "Loveleen",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14703,
+          "parentName": "singh",
+          "phone": "8844755547",
+          "status": "ACTIVE",
+          "present": false
+        }
+      ]
+    },
+    {
+      "id": "8085",
+      "date": "2025-12-06",
+      "attendance": [
+        {
+          "id": "5921",
+          "name": "Rahul",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14701,
+          "parentName": "Paul",
+          "phone": "7474551515",
+          "status": "ACTIVE",
+          "present": false
+        },
+        {
+          "id": "0c7e",
+          "name": "Farhan ",
+          "class": "10",
+          "section": "C",
+          "rollNo": 14702,
+          "parentName": "Aktar",
+          "phone": "9914585755",
+          "status": "ACTIVE",
+          "present": true
+        },
+        {
+          "id": "5eca",
+          "name": "Loveleen",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14703,
+          "parentName": "singh",
+          "phone": "8844755547",
+          "status": "ACTIVE",
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": 1765089189276,
+      "date": "2025-12-07",
+      "attendance": [
+        {
+          "id": "5921",
+          "name": "Rahul",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14701,
+          "parentName": "Paul",
+          "phone": "7474551515",
+          "status": "ACTIVE",
+          "present": true
+        },
+        {
+          "id": "0c7e",
+          "name": "Farhan ",
+          "class": "10",
+          "section": "C",
+          "rollNo": 14702,
+          "parentName": "Aktar",
+          "phone": "9914585755",
+          "status": "ACTIVE",
+          "present": false
+        },
+        {
+          "id": "5eca",
+          "name": "Loveleen",
+          "class": "10",
+          "section": "B",
+          "rollNo": 14703,
+          "parentName": "singh",
+          "phone": "8844755547",
+          "status": "ACTIVE",
+          "present": false
+        }
+      ]
     }
   ]
 }
