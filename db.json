@@ -21,10 +21,10 @@
       "status": "ACTIVE"
     },
     {
-      "name": "Love",
+      "name": "Loveleen singh",
       "class": "10",
       "section": "B",
-      "rollNo": 14702,
+      "rollNo": 14701,
       "parentName": "singh",
       "phone": "8844755548",
       "status": "ACTIVE",
@@ -38,6 +38,46 @@
       "rollNo": 14704,
       "parentName": "sharma ",
       "phone": "9944115557",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "d2f2",
+      "name": "Rajni",
+      "class": "10",
+      "section": "B",
+      "rollNo": 14705,
+      "parentName": "Khatri ",
+      "phone": "8847551544",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "098b",
+      "name": "Rajesh",
+      "class": "10",
+      "section": "B",
+      "rollNo": 14706,
+      "parentName": "Kumar",
+      "phone": "7375554976",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "c3ad",
+      "name": "Birbal ",
+      "class": "10",
+      "section": "B",
+      "rollNo": 14707,
+      "parentName": "Kumar",
+      "phone": "9945587854",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "ebaa",
+      "name": "Robin ",
+      "class": "10",
+      "section": "C",
+      "rollNo": 14707,
+      "parentName": "Pande ",
+      "phone": "7347554411",
       "status": "ACTIVE"
     }
   ],
@@ -121,7 +161,7 @@
       ]
     },
     {
-      "id": 1765089189276,
+      "id": "1765089189276",
       "date": "2025-12-07",
       "attendance": [
         {
@@ -156,6 +196,60 @@
           "phone": "8844755547",
           "status": "ACTIVE",
           "present": false
+        }
+      ]
+    },
+    {
+      "id": "1765134415543",
+      "date": "2025-12-08",
+      "attendance": [
+        {
+          "id": "5921",
+          "rollNo": 14701,
+          "name": "Rahul",
+          "class": "10",
+          "section": "B",
+          "present": true
+        },
+        {
+          "id": "0c7e",
+          "rollNo": 14702,
+          "name": "Farhan ",
+          "class": "10",
+          "section": "C",
+          "present": true
+        },
+        {
+          "id": "5eca",
+          "rollNo": 14701,
+          "name": "Loveleen singh",
+          "class": "10",
+          "section": "B",
+          "present": true
+        },
+        {
+          "id": "f20a",
+          "rollNo": 14704,
+          "name": "Rohit",
+          "class": "10",
+          "section": "B",
+          "present": true
+        },
+        {
+          "id": "d2f2",
+          "rollNo": 14705,
+          "name": "Rajni",
+          "class": "10",
+          "section": "B",
+          "present": true
+        },
+        {
+          "id": "098b",
+          "rollNo": 14706,
+          "name": "Rajesh",
+          "class": "10",
+          "section": "B",
+          "present": true
         }
       ]
     }
