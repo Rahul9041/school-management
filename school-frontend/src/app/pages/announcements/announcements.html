@@ -1,0 +1,12 @@
+<h2 class="title">📢 School Announcements</h2>
+
+<div class="announcements-container">
+  <div class="announcement-card" *ngFor="let a of announcements">
+    <h3>{{ a.title }}</h3>
+    <p class="date">📅 {{ a.date }}</p>
+    <p class="message">{{ a.message }}</p>
+    <span class="badge" [ngClass]="a.type.toLowerCase()">{{ a.type }}</span>
+  </div>
+</div>
+
+<p *ngIf="announcements.length === 0" class="no-data">No announcements available</p>

@@ -1,0 +1,39 @@
+<h2>Attendance</h2>
+
+<label>
+  Date
+  <input type="date" [(ngModel)]="selectedDate" (ngModelChange)="onDateChange()" />
+</label>
+
+<table>
+  <thead>
+    <tr>
+      <th>Roll</th>
+      <th>Name</th>
+      <th>Class</th>
+      <th>Section</th>
+      <th>Present</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let r of rows">
+      <td>{{ r.rollNo }}</td>
+      <td>{{ r.name }}</td>
+      <td>{{ r.class }}</td>
+      <td>{{ r.section }}</td>
+      <td>
+        <button (click)="toggle(r)"
+                [ngClass]="{ present: r.present, absent: !r.present }">
+          {{ r.present ? 'Present' : 'Absent' }}
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<p>
+  Present: {{ presentCount }} / {{ rows.length }}
+</p>
+
+<button (click)="saveAttendance()">Save Attendance</button>

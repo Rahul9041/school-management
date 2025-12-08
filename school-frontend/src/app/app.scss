@@ -1,0 +1,16 @@
+.app-shell {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-wrapper {
+  flex: 1;
+  display: flex;
+}
+
+.page-content {
+  flex: 1;
+  padding: 1rem;
+  background: #f5f6fa;
+}

@@ -1,0 +1,129 @@
+<div class="students-page">
+  <section class="left">
+    <h2>Students</h2>
+
+    <!-- Loading state -->
+    <p *ngIf="isLoading" class="loading">Loading...</p>
+
+    <!-- Students table -->
+    <table *ngIf="!isLoading && students.length">
+      <thead>
+        <tr>
+          <th>Roll</th>
+          <th>Name</th>
+          <th>Class</th>
+          <th>Parent</th>
+          <th>Phone</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let s of students; trackBy: trackById">
+          <td>{{ s.rollNo }}</td>
+          <td>{{ s.name }}</td>
+          <td>{{ s.class }} - {{ s.section }}</td>
+          <td>{{ s.parentName }}</td>
+          <td>{{ s.phone }}</td>
+          <td>{{ s.status }}</td>
+          <td>
+            <button (click)="editStudent(s)">Edit</button>
+            <button (click)="deleteStudent(s)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- No data -->
+    <p *ngIf="!isLoading && !students.length">No students yet.</p>
+  </section>
+
+  <!-- RIGHT FORM -->
+  <section class="right">
+    <h2>{{ selectedStudentId ? 'Edit Student' : 'Add Student' }}</h2>
+
+    <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+      <!-- NAME -->
+      <label>
+        Name
+        <input type="text" formControlName="name" />
+        <span class="error" *ngIf="studentForm.get('name')?.touched && studentForm.get('name')?.invalid">
+          Please enter student name.
+        </span>
+      </label>
+
+      <div class="row">
+        <!-- CLASS -->
+        <label>
+          Class
+          <select formControlName="class">
+            <option value="">Select</option>
+            <option *ngFor="let c of classes" [value]="c">{{ c }}</option>
+          </select>
+          <span class="error" *ngIf="studentForm.get('class')?.touched && studentForm.get('class')?.invalid">
+            Please select class.
+          </span>
+        </label>
+
+        <!-- SECTION -->
+        <label>
+          Section
+          <select formControlName="section">
+            <option value="">Select</option>
+            <option *ngFor="let s of sections" [value]="s">{{ s }}</option>
+          </select>
+          <span class="error" *ngIf="studentForm.get('section')?.touched && studentForm.get('section')?.invalid">
+            Please select section.
+          </span>
+        </label>
+      </div>
+
+      <!-- ROLL NO -->
+      <label>
+        Roll No
+        <input type="number" formControlName="rollNo" />
+        <span class="error" *ngIf="studentForm.get('rollNo')?.touched && studentForm.get('rollNo')?.invalid">
+          Please enter valid Roll No.
+        </span>
+      </label>
+
+      <!-- PARENT NAME -->
+      <label>
+        Parent Name
+        <input type="text" formControlName="parentName" />
+        <span class="error" *ngIf="studentForm.get('parentName')?.touched && studentForm.get('parentName')?.invalid">
+          Please enter parent name.
+        </span>
+      </label>
+
+      <!-- PHONE -->
+      <label>
+        Phone
+        <input type="text" formControlName="phone" />
+        <span class="error" *ngIf="studentForm.get('phone')?.touched && studentForm.get('phone')?.invalid">
+          Enter valid 10-digit phone number.
+        </span>
+      </label>
+
+      <!-- STATUS -->
+      <label>
+        Status
+        <select formControlName="status">
+          <option value="ACTIVE">Active</option>
+          <option value="INACTIVE">Inactive</option>
+        </select>
+      </label>
+
+      <!-- BUTTONS -->
+      <div class="buttons">
+        <button type="submit">
+          {{ selectedStudentId ? 'Update' : 'Create' }}
+        </button>
+
+        <button type="button" (click)="resetForm()">Clear</button>
+      </div>
+    </form>
+  </section>
+</div>

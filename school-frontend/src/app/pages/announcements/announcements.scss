@@ -1,0 +1,67 @@
+.title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #3949ab;
+  text-align: center;
+}
+
+.announcements-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.announcement-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border-left: 8px solid #6574cd;
+  position: relative;
+  transition: 0.3s;
+}
+
+.announcement-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.announcement-card h3 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.date {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0 10px;
+}
+
+.message {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 6px 14px;
+  border-radius: 18px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.badge.event   { background: #0ca678; }
+.badge.holiday { background: #f76707; }
+.badge.urgent  { background: #d6336c; }
+
+.no-data {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+  color: #888;
+}
