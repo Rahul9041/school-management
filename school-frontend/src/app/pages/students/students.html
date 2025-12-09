@@ -6,34 +6,36 @@
     <p *ngIf="isLoading" class="loading">Loading...</p>
 
     <!-- Students table -->
-    <table *ngIf="!isLoading && students.length">
-      <thead>
-        <tr>
-          <th>Roll</th>
-          <th>Name</th>
-          <th>Class</th>
-          <th>Parent</th>
-          <th>Phone</th>
-          <th>Status</th>
-          <th>Actions</th>
-        </tr>
-      </thead>
+    <div class="table-wrapper" *ngIf="!isLoading && students.length">
+      <table>
+        <thead>
+          <tr>
+            <th>Roll</th>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Parent</th>
+            <th>Phone</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
 
-      <tbody>
-        <tr *ngFor="let s of students; trackBy: trackById">
-          <td>{{ s.rollNo }}</td>
-          <td>{{ s.name }}</td>
-          <td>{{ s.class }} - {{ s.section }}</td>
-          <td>{{ s.parentName }}</td>
-          <td>{{ s.phone }}</td>
-          <td>{{ s.status }}</td>
-          <td>
-            <button (click)="editStudent(s)">Edit</button>
-            <button (click)="deleteStudent(s)">Delete</button>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+        <tbody>
+          <tr *ngFor="let s of students; trackBy: trackById">
+            <td>{{ s.rollNo }}</td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.class }} - {{ s.section }}</td>
+            <td>{{ s.parentName }}</td>
+            <td>{{ s.phone }}</td>
+            <td>{{ s.status }}</td>
+            <td>
+              <button class="edit" (click)="editStudent(s)">Edit</button>
+              <button class="delete" (click)="deleteStudent(s)">Delete</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
     <!-- No data -->
     <p *ngIf="!isLoading && !students.length">No students yet.</p>
@@ -45,7 +47,6 @@
 
     <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
 
-      <!-- NAME -->
       <label>
         Name
         <input type="text" formControlName="name" />
@@ -55,7 +56,6 @@
       </label>
 
       <div class="row">
-        <!-- CLASS -->
         <label>
           Class
           <select formControlName="class">
@@ -67,7 +67,6 @@
           </span>
         </label>
 
-        <!-- SECTION -->
         <label>
           Section
           <select formControlName="section">
@@ -80,7 +79,6 @@
         </label>
       </div>
 
-      <!-- ROLL NO -->
       <label>
         Roll No
         <input type="number" formControlName="rollNo" />
@@ -89,7 +87,6 @@
         </span>
       </label>
 
-      <!-- PARENT NAME -->
       <label>
         Parent Name
         <input type="text" formControlName="parentName" />
@@ -98,7 +95,6 @@
         </span>
       </label>
 
-      <!-- PHONE -->
       <label>
         Phone
         <input type="text" formControlName="phone" />
@@ -107,7 +103,6 @@
         </span>
       </label>
 
-      <!-- STATUS -->
       <label>
         Status
         <select formControlName="status">
@@ -116,12 +111,8 @@
         </select>
       </label>
 
-      <!-- BUTTONS -->
       <div class="buttons">
-        <button type="submit">
-          {{ selectedStudentId ? 'Update' : 'Create' }}
-        </button>
-
+        <button type="submit">{{ selectedStudentId ? 'Update' : 'Create' }}</button>
         <button type="button" (click)="resetForm()">Clear</button>
       </div>
     </form>

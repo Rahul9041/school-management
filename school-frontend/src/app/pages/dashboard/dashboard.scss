@@ -6,21 +6,23 @@
   color: #3949ab;
 }
 
+/* Cards Responsive Grid */
 .cards {
-  display: flex;
+  display: grid;
   gap: 20px;
-  flex-wrap: wrap;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 }
 
+/* Individual Card */
 .card {
   background: #fff;
-  width: 280px;
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
-  transition: 0.3s ease;
+  transition: 0.25s ease;
   cursor: pointer;
   font-family: 'Poppins', sans-serif;
+  text-align: center;
 }
 
 .card:hover {
@@ -28,6 +30,7 @@
   box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
 }
 
+/* Text */
 .card h3 {
   margin: 0;
   font-size: 18px;
@@ -37,8 +40,9 @@
 
 .card .value {
   margin-top: 10px;
-  font-size: 15px;
-  color: #555;
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
 }
 
 .info-text {
@@ -46,4 +50,21 @@
   font-size: 14px;
   color: #666;
   font-family: 'Poppins', sans-serif;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ----------- Responsive Breakpoints ------------ */
+@media (max-width: 600px) {
+  .dashboard-title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .info-text {
+    font-size: 13px;
+    padding: 0 12px;
+  }
 }

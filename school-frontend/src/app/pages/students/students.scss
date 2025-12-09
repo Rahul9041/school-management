@@ -2,12 +2,15 @@
   display: flex;
   gap: 2rem;
   padding: 1rem;
+  align-items: flex-start;
 }
 
+/* Left & Right width for desktop */
 .left, .right {
   width: 50%;
 }
 
+/* Form layout */
 .right form {
   display: flex;
   flex-direction: column;
@@ -29,14 +32,21 @@ input, select {
   gap: 1rem;
 }
 
+/* Error text */
 .error {
   color: red;
   font-size: 12px;
 }
 
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
+  min-width: 600px;
 }
 
 table th, table td {
@@ -44,12 +54,71 @@ table th, table td {
   border: 1px solid #ddd;
 }
 
+/* Buttons inside table */
+.edit {
+  background: #3949ab;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.delete {
+  background: crimson;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.edit:hover, .delete:hover {
+  opacity: 0.8;
+}
+
+/* Form buttons */
 .buttons {
   display: flex;
   gap: 1rem;
 }
 
 button {
-  padding: 8px 12px;
+  padding: 10px 14px;
   cursor: pointer;
+  border-radius: 6px;
+  border: none;
+}
+
+/* ---------------- 🌟 RESPONSIVE 🌟 ---------------- */
+@media (max-width: 950px) {
+  .students-page {
+    flex-direction: column;
+  }
+  .left, .right {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .row {
+    flex-direction: column;
+  }
+  table th, table td {
+    font-size: 13px;
+    padding: 6px;
+  }
+  button {
+    padding: 8px 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  h2 {
+    text-align: center;
+  }
+  .buttons {
+    flex-direction: column;
+  }
+  .buttons button {
+    width: 100%;
+  }
 }

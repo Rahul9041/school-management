@@ -7,16 +7,21 @@
   background: #3949ab;
   color: #fff;
   font-family: 'Poppins', sans-serif;
+  flex-wrap: wrap; /* allows responsive wrapping */
 }
 
+/* Brand */
 .brand {
   font-size: 18px;
   font-weight: 600;
+  white-space: nowrap;
 }
 
+/* Navigation Links */
 .nav-links {
   display: flex;
   gap: 2rem;
+  align-items: center;
 }
 
 .nav-links a {
@@ -29,7 +34,7 @@
   transition: 0.3s ease;
 }
 
-/* Hover Effect */
+/* Hover effect */
 .nav-links a:hover {
   background: #fff;
   color: #3949ab;
@@ -44,10 +49,59 @@
   font-weight: 600;
 }
 
+/* Right section (future: profile/logout) */
 .right span {
   background: #fff;
   padding: 6px 14px;
   border-radius: 20px;
   color: #3949ab;
   font-weight: 600;
+}
+
+/* ------------ 🌟 RESPONSIVENESS 🌟 ----------- */
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    height: auto;
+    padding: 12px;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.7rem;
+  }
+
+  .nav-links a {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+}
+
+/* Ultra-small screens */
+@media (max-width: 450px) {
+  .nav-links {
+    flex-direction: column;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 8px;
+  }
+
+  .right {
+    margin-top: 6px;
+  }
 }

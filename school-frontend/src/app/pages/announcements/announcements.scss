@@ -6,48 +6,55 @@
   text-align: center;
 }
 
+/* Container */
 .announcements-container {
-  display: flex;
-  flex-direction: column;
+  display: grid;
   gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
 }
 
+/* Cards */
 .announcement-card {
   background: #fff;
-  padding: 20px;
+  padding: 22px;
   border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
   border-left: 8px solid #6574cd;
   position: relative;
   transition: 0.3s;
 }
 
 .announcement-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
+/* Title */
 .announcement-card h3 {
   margin: 0;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 600;
 }
 
+/* Date */
 .date {
   font-size: 14px;
   color: #666;
-  margin: 5px 0 10px;
+  margin: 6px 0 10px;
 }
 
+/* Message */
 .message {
   font-size: 16px;
   line-height: 1.5;
+  margin-bottom: 18px;
 }
 
+/* Badge */
 .badge {
   position: absolute;
-  top: 20px;
-  right: 20px;
+  top: 18px;
+  right: 18px;
   padding: 6px 14px;
   border-radius: 18px;
   color: #fff;
@@ -59,9 +66,38 @@
 .badge.holiday { background: #f76707; }
 .badge.urgent  { background: #d6336c; }
 
+/* If no data */
 .no-data {
   text-align: center;
   font-size: 18px;
   margin-top: 20px;
   color: #888;
+}
+
+/* ---------------- 🌟 RESPONSIVE BREAKPOINTS 🌟 ---------------- */
+@media (max-width: 650px) {
+  .announcement-card {
+    padding: 18px;
+  }
+
+  .announcement-card h3 {
+    font-size: 18px;
+  }
+
+  .message {
+    font-size: 15px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .badge {
+    position: static;
+    margin-top: 12px;
+    display: inline-block;
+  }
 }

@@ -1,7 +1,7 @@
 import {
   Title
-} from "./chunk-EELCQNL5.js";
-import "./chunk-WLSG7ZGN.js";
+} from "./chunk-65X5L3H5.js";
+import "./chunk-EQ5BC4E2.js";
 import {
   HashLocationStrategy,
   Location,
@@ -10,10 +10,10 @@ import {
   PathLocationStrategy,
   PlatformNavigation,
   ViewportScroller
-} from "./chunk-J4P52TQD.js";
+} from "./chunk-OQT2L36L.js";
 import {
   LOCATION_INITIALIZED
-} from "./chunk-EHTA3GGT.js";
+} from "./chunk-DPS6DF4Q.js";
 import {
   APP_BOOTSTRAP_LISTENER,
   ApplicationRef,
@@ -51,11 +51,13 @@ import {
   afterNextRender,
   booleanAttribute,
   createEnvironmentInjector,
+  defer,
   formatRuntimeError,
   inject,
   input,
   isInjectable,
   isNgModule,
+  isObservable,
   isPromise,
   isStandalone,
   makeEnvironmentProviders,
@@ -86,12 +88,7 @@ import {
   ɵɵloadQuery,
   ɵɵqueryRefresh,
   ɵɵsanitizeUrlOrResourceUrl
-} from "./chunk-LFEXZ7N6.js";
-import {
-  defer,
-  isObservable
-} from "./chunk-J46EEYGT.js";
-import "./chunk-4YCCEXQQ.js";
+} from "./chunk-IH3EMJUE.js";
 import {
   BehaviorSubject,
   EMPTY,
@@ -124,7 +121,7 @@ import {
   takeUntil,
   tap,
   throwError
-} from "./chunk-U7EDC2PH.js";
+} from "./chunk-T2UPE7AW.js";
 
 // node_modules/@angular/router/fesm2022/_router-chunk.mjs
 var PRIMARY_OUTLET = "primary";

@@ -1,9 +1,18 @@
-/* src/app/pages/attendance/attendance.component.css */
+.attendance-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  font-family: 'Poppins', sans-serif;
+  color: #3949ab;
+}
+
+/* Filter (date input) */
 .filters {
   display: flex;
   gap: 12px;
   align-items: center;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
 }
 
 .filters label {
@@ -12,12 +21,106 @@
   font-size: 14px;
 }
 
-button { padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+input[type="date"] {
+  padding: 8px;
+  margin-top: 4px;
+  font-size: 14px;
+}
 
-button.present { background: #43a047; color: white; border: none; }
-button.absent  { background: #ef5350; color: white; border: none; }
+/* Table responsive support */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
 
-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-th, td { padding: 8px 10px; border: 1px solid #eee; text-align: left; }
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  background: #fff;
+  border-radius: 6px;
+}
 
-.message { margin-top: 8px; color: #2e7d32; }
+th, td {
+  padding: 10px 12px;
+  border: 1px solid #eee;
+  text-align: left;
+  font-size: 15px;
+}
+
+/* Present / Absent button */
+button.present {
+  background: #43a047;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.absent {
+  background: #ef5350;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.present:hover,
+button.absent:hover {
+  opacity: 0.85;
+}
+
+.summary {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.save-btn {
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: #3949ab;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.save-btn:hover {
+  opacity: 0.9;
+}
+
+/* ----------------- 🌟 Responsive Breakpoints 🌟 ----------------- */
+@media (max-width: 750px) {
+  .attendance-title {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  th, td {
+    font-size: 13px;
+    padding: 7px;
+  }
+  .filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .save-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 450px) {
+  th, td {
+    font-size: 12px;
+  }
+  button.present, button.absent {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}
